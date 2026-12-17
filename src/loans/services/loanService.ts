@@ -4,7 +4,7 @@ import type { Transaction } from '../../shared/db.ts';
 import type { LoanRepository } from '../repositories/loanRepository.ts';
 import { MAX_ACTIVE_LOANS } from '../entities/loan.ts';
 import type { Loan } from '../entities/loan.ts';
-import type { EquipmentApi } from '../../equipment/api.ts';
+import type { EquipmentApi } from '../../equipments/api.ts';
 import type { BorrowersApi } from '../../borrowers/api.ts';
 
 export interface LoanService {
